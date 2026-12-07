@@ -1,0 +1,3 @@
+# Cloudflare static assets: a FragmentedFS blob is never rewritten under its name (ports/pack-store.mjs).
+/ports/*/store/blobs/*
+  Cache-Control: public, max-age=31536000, immutable
