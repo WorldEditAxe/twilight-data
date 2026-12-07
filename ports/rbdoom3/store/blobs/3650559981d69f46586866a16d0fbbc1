@@ -1,0 +1,24 @@
+{
+ "engine": {
+  "name": "RBDOOM-3-BFG",
+  "commit": "ea29c006e84fedcc0e7c173c383a087ce0a8c0d5"
+ },
+ "wasm": {
+  "file": "rbdoom3.wasm",
+  "size": 17808557,
+  "sha256": "b82bd05a1b209c19b088ab3646469fb3bb4c53ad71207f12fc56640e0824e8e9",
+  "regionBase": 18087952
+ },
+ "data": {
+  "index": "data.json",
+  "archive": "data.bin",
+  "size": 559998656
+ },
+ "args": [
+  "+set",
+  "com_skipIntroVideos",
+  "1",
+  "+map",
+  "game/demo_mars_city1"
+ ]
+}

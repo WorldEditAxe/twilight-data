@@ -1,0 +1,12 @@
+# Not uploaded by `wrangler deploy` (the adapter appends its own entries below): the ports' raw build output, which the
+# pages read from static/ports/<name>/store/ instead (ports/pack-store.mjs).
+/ports/quake/vkquake.wasm
+/ports/quake/pak0.pak.gz.*
+/ports/quake/manifest.json
+/ports/filament/filament.wasm
+/ports/filament/default.uberz
+/ports/filament/ground.filamat
+/ports/filament/manifest.json
+/ports/filament/models
+/ports/filament/ibl
+/ports/*/store.tmp

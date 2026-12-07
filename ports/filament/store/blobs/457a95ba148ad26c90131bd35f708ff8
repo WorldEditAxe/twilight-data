@@ -1,0 +1,114 @@
+{
+ "filament": {
+  "commit": "22c5385ad79d62893d2c49b8fa9b2c0f9112b1cc",
+  "version": "1.81.0"
+ },
+ "wasm": {
+  "file": "filament.wasm",
+  "bytes": 4080074,
+  "globalBase": 18087952,
+  "heapBase": 22741552,
+  "reserve": 16777216
+ },
+ "uberz": {
+  "file": "default.uberz",
+  "bytes": 138499
+ },
+ "ground": {
+  "file": "ground.filamat",
+  "bytes": 99943
+ },
+ "models": [
+  {
+   "id": "damaged-helmet",
+   "name": "Damaged Helmet",
+   "credit": "theblueturtle_ (model, 2016); glTF conversion by ctxwing (2018)",
+   "license": "CC BY 4.0 (conversion) / CC BY-NC 4.0 (original model), as listed by Khronos",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DamagedHelmet",
+   "file": "models/damaged-helmet.glb",
+   "bytes": 3773916
+  },
+  {
+   "id": "flight-helmet",
+   "name": "Flight Helmet",
+   "credit": "Khronos glTF Sample Assets (2018)",
+   "license": "CC0 1.0",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/FlightHelmet",
+   "file": "models/flight-helmet.glb",
+   "bytes": 11898272
+  },
+  {
+   "id": "toy-car",
+   "name": "Toy Car",
+   "credit": "Khronos glTF Sample Assets (2020)",
+   "license": "CC0 1.0",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar",
+   "file": "models/toy-car.glb",
+   "bytes": 5422412
+  },
+  {
+   "id": "sheen-chair",
+   "name": "Sheen Chair",
+   "credit": "Wayfair, LLC (2020)",
+   "license": "CC0 1.0",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair",
+   "file": "models/sheen-chair.glb",
+   "bytes": 4125648
+  },
+  {
+   "id": "lantern",
+   "name": "Lantern",
+   "credit": "Microsoft (2017), Frank Galligan (2018)",
+   "license": "CC0 1.0",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern",
+   "file": "models/lantern.glb",
+   "bytes": 9564264
+  }
+ ],
+ "ibls": [
+  {
+   "id": "venice-sunset",
+   "name": "Venice Sunset",
+   "credit": "Greg Zaal, Poly Haven",
+   "license": "CC0 1.0",
+   "url": "https://polyhaven.com/a/venice_sunset",
+   "intensity": 30000,
+   "ibl": "ibl/venice-sunset_ibl.ktx",
+   "skybox": "ibl/venice-sunset_skybox.ktx",
+   "bytes": 8386984
+  },
+  {
+   "id": "spruit-sunrise",
+   "name": "Spruit Sunrise",
+   "credit": "Greg Zaal, Poly Haven",
+   "license": "CC0 1.0",
+   "url": "https://polyhaven.com/a/spruit_sunrise",
+   "intensity": 20000,
+   "ibl": "ibl/spruit-sunrise_ibl.ktx",
+   "skybox": "ibl/spruit-sunrise_skybox.ktx",
+   "bytes": 8386980
+  },
+  {
+   "id": "studio-small-08",
+   "name": "Studio",
+   "credit": "Sergej Majboroda, Poly Haven",
+   "license": "CC0 1.0",
+   "url": "https://polyhaven.com/a/studio_small_08",
+   "intensity": 40000,
+   "ibl": "ibl/studio-small-08_ibl.ktx",
+   "skybox": "ibl/studio-small-08_skybox.ktx",
+   "bytes": 8386992
+  },
+  {
+   "id": "kloofendal-sky",
+   "name": "Kloofendal Sky",
+   "credit": "Greg Zaal (original), Jarod Guest (sky edits), Poly Haven",
+   "license": "CC0 1.0",
+   "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+   "intensity": 20000,
+   "ibl": "ibl/kloofendal-sky_ibl.ktx",
+   "skybox": "ibl/kloofendal-sky_skybox.ktx",
+   "bytes": 8386980
+  }
+ ]
+}
