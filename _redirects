@@ -1,2 +1,4 @@
 # twilight.q13x.com (Cloudflare) serves this repository at the root; the site is built for GitHub Pages under /twilight-data/.
+/twilight-data / 301
+/twilight-data/ / 200
 /twilight-data/* /:splat 200
