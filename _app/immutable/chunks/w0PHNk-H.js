@@ -1,1 +1,0 @@
-import{bt as e}from"./DAzlxGDs.js";function t(t){return t.jspi?{ok:!0,mode:`jspi`}:e(t)?{ok:!0,mode:`deferred`}:{ok:!1,mode:null,reason:`Vulkan needs JavaScript Promise Integration (JSPI) in this build of Twilight, and this browser does not have it`}}export{t};

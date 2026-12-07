@@ -1,0 +1,25 @@
+{
+ "engine": {
+  "name": "vkQuake",
+  "commit": "cd49f016939242e2e50276fe2881ff71278f12c3"
+ },
+ "wasm": {
+  "file": "vkquake.wasm",
+  "size": 2560614,
+  "sha256": "cb979eac8f0ebd015202ec6f75647cc0e788760043fd6058898f318ed040a6e8",
+  "regionBase": 18087952
+ },
+ "files": [
+  {
+   "path": "id1/pak0.pak",
+   "size": 18689235,
+   "sha256": "35a9c55e5e5a284a159ad2a62e0e8def23d829561fe2f54eb402dbc0a9a946af",
+   "gzip": [
+    {
+     "file": "pak0.pak.gz.00",
+     "size": 8561906
+    }
+   ]
+  }
+ ]
+}

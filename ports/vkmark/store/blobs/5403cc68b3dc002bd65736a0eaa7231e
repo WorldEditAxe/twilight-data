@@ -1,0 +1,140 @@
+{
+ "engine": {
+  "name": "vkmark",
+  "version": "2025.01",
+  "commit": "83a128d65b1adddfacb4fa2e555a7e90817a7266"
+ },
+ "wasm": {
+  "file": "vkmark.wasm",
+  "size": 1962694,
+  "sha256": "2a393edba70a34f55479234985b3404141370f1312863ec6a6d1649b4b84d813",
+  "regionBase": 18087952
+ },
+ "files": [
+  {
+   "path": "data/models/cat.3ds",
+   "size": 231714,
+   "sha256": "9e535473afd73d3dbeda82e98f32072853cf2966048f69613739813fa4695450"
+  },
+  {
+   "path": "data/models/cube.3ds",
+   "size": 699,
+   "sha256": "8d8b716db79445dbd009da40b788b6c3cd4760035ed17f5dd9b53d1050c799b9"
+  },
+  {
+   "path": "data/models/horse.3ds",
+   "size": 143522,
+   "sha256": "1c241dbf9188b5c673cb6d1887492e305d53eba5ccf194e90314d8deb9d0a111"
+  },
+  {
+   "path": "data/models/kmscube.ply",
+   "size": 471,
+   "sha256": "f274c0970a42589a8d064c6cb22fa45ebcaa4913f02ce851c004ad98689fb113"
+  },
+  {
+   "path": "data/shaders/desktop.frag.spv",
+   "size": 648,
+   "sha256": "913fe96b2531b6a22ec0d1d018e9f9bc6006a24a32f93e944f68eb09486786ad"
+  },
+  {
+   "path": "data/shaders/desktop.vert.spv",
+   "size": 1216,
+   "sha256": "bce3c51ace0e19cf2d26e833bdd3d834f01eef67c62ed02ae7f8133786576da7"
+  },
+  {
+   "path": "data/shaders/effect2d-blur.frag.spv",
+   "size": 4740,
+   "sha256": "c9c0a6736e1dfbd75be7f8841f1e3265dda8c8c2190f85a3db30962fd39d8411"
+  },
+  {
+   "path": "data/shaders/effect2d-edge.frag.spv",
+   "size": 3244,
+   "sha256": "67e41d03a22a08185162f6833d60bc852c387713b1e92f997a4a8b855edf00ae"
+  },
+  {
+   "path": "data/shaders/effect2d-none.frag.spv",
+   "size": 780,
+   "sha256": "baa7de65b53318f5c2e64f22fc029badc5b1f60d2fe2f5c80290e14a02335bd4"
+  },
+  {
+   "path": "data/shaders/effect2d.vert.spv",
+   "size": 932,
+   "sha256": "ce9f6813250bcc71283536a48449d493ea4486ac93f777ebcca7a9235b1f1f29"
+  },
+  {
+   "path": "data/shaders/light-advanced.frag.spv",
+   "size": 1896,
+   "sha256": "f2dc48ca1fb67e64e72f59c69a5318eded71c3199cd9006450bd0f0d73ae7328"
+  },
+  {
+   "path": "data/shaders/light-advanced.vert.spv",
+   "size": 1640,
+   "sha256": "9a92766e3121e4c0f83514e2cf5218d259fc8d783ff0e15b68b0eb292b199dad"
+  },
+  {
+   "path": "data/shaders/light-basic-tex.frag.spv",
+   "size": 756,
+   "sha256": "6bc93a7a2eb10a353af0436f143d774a0fd7223ba1c0d25158ddaf81a7c05778"
+  },
+  {
+   "path": "data/shaders/light-basic-tex.vert.spv",
+   "size": 2584,
+   "sha256": "bc6dfa298d8bf6338ca47a246eaa9c8a27a6559f0edb5ef5cb58441a2909b362"
+  },
+  {
+   "path": "data/shaders/light-basic.frag.spv",
+   "size": 380,
+   "sha256": "8f55fecb7b73da2d6526e220294671709da9be6656648beebdb65e9e4c768c64"
+  },
+  {
+   "path": "data/shaders/light-basic.vert.spv",
+   "size": 2392,
+   "sha256": "26a7175dabb6a52d78adca64946d059cd68e7b622168841c03b216b55a6b836c"
+  },
+  {
+   "path": "data/shaders/light-cel.frag.spv",
+   "size": 2664,
+   "sha256": "6fb2f1cf065d141e8cf13129f10cbfde311398c38de2598ab168dc3f17c009f0"
+  },
+  {
+   "path": "data/shaders/light-phong.frag.spv",
+   "size": 2972,
+   "sha256": "8f65c8fe5fe2b1a3d6da8ac0abd41f0a88ffedb4a57f1f216b6ef8a694d6de6f"
+  },
+  {
+   "path": "data/shaders/light-phong.vert.spv",
+   "size": 1976,
+   "sha256": "106d0bd6f8ba13fdb018f9da892c0319c469fcdaa5690550a74d83063ced7796"
+  },
+  {
+   "path": "data/shaders/vkcube.frag.spv",
+   "size": 380,
+   "sha256": "e0526f01c34547c30bc16b96afc8f850162e0b4e34779ca14fc615261a428ec7"
+  },
+  {
+   "path": "data/shaders/vkcube.vert.spv",
+   "size": 2640,
+   "sha256": "bd649a579fb0ed818120070dc671f26a257296a91afd0861ae660350b33a1aee"
+  },
+  {
+   "path": "data/textures/crate-base.jpg",
+   "size": 99271,
+   "sha256": "5fe037183cd61c5b0b80e38fb8d57646cef3c6170bb7283031505e77f041bd6e"
+  },
+  {
+   "path": "data/textures/desktop-background-1920x1080.png",
+   "size": 47978,
+   "sha256": "1468050aba1346e3a6de3f7f7ca2b443ec257e17ce80ed7fb7cb79df0181cf98"
+  },
+  {
+   "path": "data/textures/desktop-background-800x600.png",
+   "size": 14144,
+   "sha256": "cc310ba5d5f801743628a96b23eab62340d4adaa628dc45d7a124f50c63127f3"
+  },
+  {
+   "path": "data/textures/desktop-window.png",
+   "size": 45536,
+   "sha256": "b7e275701a9f40f50c887ca2a2b79b63e09cd106adfa506d21ebf3da3ce8d917"
+  }
+ ]
+}

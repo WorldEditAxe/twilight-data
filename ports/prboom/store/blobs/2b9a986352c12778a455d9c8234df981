@@ -1,0 +1,25 @@
+{
+ "engine": {
+  "name": "PrBoom+",
+  "commit": "969515162c5aebea4ad7a125ee178dcad3d576ad"
+ },
+ "wasm": {
+  "file": "prboom-plus.wasm",
+  "size": 2114511,
+  "sha256": "cab03cb94d6b403aa5cf1c91d58af8cd06b7904b37172ba4d83ce732a0af2e8b",
+  "regionBase": 18087952
+ },
+ "files": [
+  {
+   "path": "prboom-plus.wad",
+   "size": 357768,
+   "sha256": "29e6e18023cf39319f9984107f5f0f796b2593b1c3a55fc79adf3ae12498a6ce"
+  },
+  {
+   "path": "doom1.wad",
+   "size": 4196020,
+   "sha256": "1d7d43be501e67d927e415e0b8f3e29c3bf33075e859721816f652a526cac771",
+   "gzip": true
+  }
+ ]
+}
